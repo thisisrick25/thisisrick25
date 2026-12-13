@@ -3,7 +3,7 @@
 <div align="right">
 
 <!-- WAKATIME_SINCETODAY:START -->
-**All-Time Total:** 2,592 hrs 3 mins (since Thu Sep 3rd 2020)
+**All-Time Total:** 2,640 hrs 6 mins (since Thu Sep 3rd 2020)
 <!-- WAKATIME_SINCETODAY:END -->
 
 </div>
@@ -14,30 +14,30 @@
 <td valign="top" width="50%">
 
 <!-- WAKATIME_LAST7TOTAL:START -->
-**Last 7 Days:** 16 hrs 30 mins total • 2 hrs 21 mins/day
+**Last 7 Days:** 36 hrs 7 mins total • 5 hrs 9 mins/day
 <!-- WAKATIME_LAST7TOTAL:END -->
 
 <!-- WAKATIME_LAST30TOTAL:START -->
-**Last 30 Days:** 66 hrs 56 mins total • 2 hrs 34 mins/day
+**Last 30 Days:** 83 hrs 30 mins total • 3 hrs 12 mins/day
 <!-- WAKATIME_LAST30TOTAL:END -->
 
 <!-- WAKATIME_LASTYEARTOTAL:START -->
-**Last Year:** 533 hrs 23 mins total • 1 hr 56 mins/day
+**Last Year:** 558 hrs 37 mins total • 2 hrs 1 min/day
 <!-- WAKATIME_LASTYEARTOTAL:END -->
 
 </td>
 <td valign="top" width="50%">
 
 <!-- WAKATIME_LAST30AITOKENS:START -->
-**Last 30 Days AI Tokens:** 51.8M in • 1.8M out
+**Last 30 Days AI Tokens:** 64.0M in • 2.4M out
 <!-- WAKATIME_LAST30AITOKENS:END -->
 
 <!-- WAKATIME_LAST30AIRATIO:START -->
-**Last 30 Days AI vs Human:** 70% AI • 30% human
+**Last 30 Days AI vs Human:** 85% AI • 15% human
 <!-- WAKATIME_LAST30AIRATIO:END -->
 
 <!-- WAKATIME_LASTYEARAITOKENS:START -->
-**Last Year AI Tokens:** 413.2M in • 12.3M out
+**Last Year AI Tokens:** 439.8M in • 13.5M out
 <!-- WAKATIME_LASTYEARAITOKENS:END -->
 
 </td>
@@ -46,13 +46,13 @@
 <td valign="top" width="50%">
 
 <!-- WAKATIME_LAST30AICOST:START -->
-**Last 30 Days AI Cost:** $2183.28 total
+**Last 30 Days AI Cost:** $2574.51 total
 
 <pre>
-Nemotron  ██████████████████░░  $1997.47
-GLM       █░░░░░░░░░░░░░░░░░░░  $97.86
-K         ░░░░░░░░░░░░░░░░░░░░  $49.31
-Opus      ░░░░░░░░░░░░░░░░░░░░  $20.57
+Nemotron  ██████████████░░░░░░  $1860.53
+GLM       ████░░░░░░░░░░░░░░░░  $546.60
+K         █░░░░░░░░░░░░░░░░░░░  $121.32
+Opus      ░░░░░░░░░░░░░░░░░░░░  $27.01
 Code      ░░░░░░░░░░░░░░░░░░░░  $8.66
 </pre>
 <!-- WAKATIME_LAST30AICOST:END -->
@@ -64,10 +64,10 @@ Code      ░░░░░░░░░░░░░░░░░░░░  $8.66
 **Last 30 Days Activity Categories:**
 
 <pre>
-AI Coding      ████████████████░░░░   82.0%  60 hrs 39 mins
-Coding         ██░░░░░░░░░░░░░░░░░░   11.4%  8 hrs 27 mins
-Writing Docs   █░░░░░░░░░░░░░░░░░░░    5.2%  3 hrs 50 mins
-Building       ░░░░░░░░░░░░░░░░░░░░    1.3%  58 mins
+AI Coding      ██████████████████░░   90.2%  87 hrs 47 mins
+Coding         █░░░░░░░░░░░░░░░░░░░    6.6%  6 hrs 25 mins
+Writing Docs   ░░░░░░░░░░░░░░░░░░░░    2.4%  2 hrs 19 mins
+Building       ░░░░░░░░░░░░░░░░░░░░    0.8%  46 mins
 Writing Tests  ░░░░░░░░░░░░░░░░░░░░    0.0%  0 secs
 </pre>
 
@@ -110,11 +110,11 @@ _Category times are an activity breakdown and may not add up to the total coding
 **Last Year Languages:**
 
 <pre>
-TypeScript  ████░░░░░░░░░░░░░░░░   22.0%  127 hrs 1 min [AI 54% · Manual 46%]
-Markdown    ████░░░░░░░░░░░░░░░░   18.8%  108 hrs 36 mins [AI 74% · Manual 26%]
-Python      ███░░░░░░░░░░░░░░░░░   16.8%  97 hrs 7 mins [AI 71% · Manual 29%]
-TeX         ███░░░░░░░░░░░░░░░░░   13.2%  76 hrs 32 mins [AI 78% · Manual 22%]
-Other       ██░░░░░░░░░░░░░░░░░░    7.8%  44 hrs 55 mins [AI 100% · Manual 0%]
+TypeScript  ████░░░░░░░░░░░░░░░░   21.9%  134 hrs 7 mins [AI 56% · Manual 44%]
+Markdown    ████░░░░░░░░░░░░░░░░   20.5%  125 hrs 9 mins [AI 78% · Manual 22%]
+Python      ███░░░░░░░░░░░░░░░░░   15.6%  95 hrs 33 mins [AI 75% · Manual 25%]
+TeX         ███░░░░░░░░░░░░░░░░░   12.5%  76 hrs 32 mins [AI 78% · Manual 22%]
+Other       ██░░░░░░░░░░░░░░░░░░    8.7%  52 hrs 55 mins [AI 100% · Manual 0%]
 </pre>
 <!-- WAKATIME_LASTYEARLANGUAGES:END -->
 
