@@ -3,7 +3,7 @@
 <div align="right">
 
 <!-- WAKATIME_SINCETODAY:START -->
-**All-Time Total:** 2,640 hrs 6 mins (since Thu Sep 3rd 2020)
+**All-Time Total:** 2,677 hrs 20 mins (since Thu Sep 3rd 2020)
 <!-- WAKATIME_SINCETODAY:END -->
 
 </div>
@@ -14,30 +14,30 @@
 <td valign="top" width="50%">
 
 <!-- WAKATIME_LAST7TOTAL:START -->
-**Last 7 Days:** 36 hrs 7 mins total • 5 hrs 9 mins/day
+**Last 7 Days:** 33 hrs 59 mins total • 4 hrs 51 mins/day
 <!-- WAKATIME_LAST7TOTAL:END -->
 
 <!-- WAKATIME_LAST30TOTAL:START -->
-**Last 30 Days:** 83 hrs 30 mins total • 3 hrs 12 mins/day
+**Last 30 Days:** 106 hrs 21 mins total • 3 hrs 47 mins/day
 <!-- WAKATIME_LAST30TOTAL:END -->
 
 <!-- WAKATIME_LASTYEARTOTAL:START -->
-**Last Year:** 558 hrs 37 mins total • 2 hrs 1 min/day
+**Last Year:** 571 hrs 55 mins total • 2 hrs 4 mins/day
 <!-- WAKATIME_LASTYEARTOTAL:END -->
 
 </td>
 <td valign="top" width="50%">
 
 <!-- WAKATIME_LAST30AITOKENS:START -->
-**Last 30 Days AI Tokens:** 64.0M in • 2.4M out
+**Last 30 Days AI Tokens:** 76.2M in • 3.7M out
 <!-- WAKATIME_LAST30AITOKENS:END -->
 
 <!-- WAKATIME_LAST30AIRATIO:START -->
-**Last 30 Days AI vs Human:** 85% AI • 15% human
+**Last 30 Days AI vs Human:** 70% AI • 30% human
 <!-- WAKATIME_LAST30AIRATIO:END -->
 
 <!-- WAKATIME_LASTYEARAITOKENS:START -->
-**Last Year AI Tokens:** 439.8M in • 13.5M out
+**Last Year AI Tokens:** 451.2M in • 15.0M out
 <!-- WAKATIME_LASTYEARAITOKENS:END -->
 
 </td>
@@ -46,13 +46,13 @@
 <td valign="top" width="50%">
 
 <!-- WAKATIME_LAST30AICOST:START -->
-**Last 30 Days AI Cost:** $2574.51 total
+**Last 30 Days AI Cost:** $3253.46 total
 
 <pre>
-Nemotron  ██████████████░░░░░░  $1860.53
-GLM       ████░░░░░░░░░░░░░░░░  $546.60
-K         █░░░░░░░░░░░░░░░░░░░  $121.32
-Opus      ░░░░░░░░░░░░░░░░░░░░  $27.01
+Nemotron  ████████████░░░░░░░░  $1981.66
+GLM       ███████░░░░░░░░░░░░░  $1098.26
+K         █░░░░░░░░░░░░░░░░░░░  $123.64
+Opus      ░░░░░░░░░░░░░░░░░░░░  $30.37
 Code      ░░░░░░░░░░░░░░░░░░░░  $8.66
 </pre>
 <!-- WAKATIME_LAST30AICOST:END -->
@@ -64,10 +64,10 @@ Code      ░░░░░░░░░░░░░░░░░░░░  $8.66
 **Last 30 Days Activity Categories:**
 
 <pre>
-AI Coding      ██████████████████░░   90.2%  87 hrs 47 mins
-Coding         █░░░░░░░░░░░░░░░░░░░    6.6%  6 hrs 25 mins
-Writing Docs   ░░░░░░░░░░░░░░░░░░░░    2.4%  2 hrs 19 mins
-Building       ░░░░░░░░░░░░░░░░░░░░    0.8%  46 mins
+AI Coding      ██████████████████░░   91.6%  112 hrs 59 mins
+Coding         █░░░░░░░░░░░░░░░░░░░    4.5%  5 hrs 33 mins
+Writing Docs   █░░░░░░░░░░░░░░░░░░░    3.9%  4 hrs 50 mins
+Building       ░░░░░░░░░░░░░░░░░░░░    0.0%  1 min
 Writing Tests  ░░░░░░░░░░░░░░░░░░░░    0.0%  0 secs
 </pre>
 
@@ -82,11 +82,11 @@ _Category times are an activity breakdown and may not add up to the total coding
 <!-- PRS:START -->
 ### Recent Pull Requests
 
+- [feat: support any OpenCode provider + structured reviews with inline comments](https://github.com/thisisrick25/openbot/pull/2) ***in [thisisrick25/openbot](https://github.com/thisisrick25/openbot)***
+- [Test PR for openbot review](https://github.com/thisisrick25/openbot/pull/1) ***in [thisisrick25/openbot](https://github.com/thisisrick25/openbot)***
+- [Add ETIC and ICEC 2026 papers](https://github.com/thisisrick25/swapnaneel.me/pull/249) ***in [thisisrick25/swapnaneel.me](https://github.com/thisisrick25/swapnaneel.me)***
 - [fix(wakatime): enhance stats fetching with retry logic and update han…](https://github.com/thisisrick25/readme-engine/pull/71) ***in [thisisrick25/readme-engine](https://github.com/thisisrick25/readme-engine)***
 - [fix(wakatime): log non-OK WakaTime API responses in fetchJson](https://github.com/thisisrick25/readme-engine/pull/68) ***in [thisisrick25/readme-engine](https://github.com/thisisrick25/readme-engine)***
-- [Add workflow for generating contribution summaries](https://github.com/thisisrick25/writings/pull/1) ***in [thisisrick25/writings](https://github.com/thisisrick25/writings)***
-- [fix(wakatime): inline total into AI cost heading](https://github.com/thisisrick25/readme-engine/pull/65) ***in [thisisrick25/readme-engine](https://github.com/thisisrick25/readme-engine)***
-- [feat(wakatime): add AI changes, models and ratio facets](https://github.com/thisisrick25/readme-engine/pull/62) ***in [thisisrick25/readme-engine](https://github.com/thisisrick25/readme-engine)***
 <!-- PRS:END -->
 
 </td>
@@ -110,11 +110,11 @@ _Category times are an activity breakdown and may not add up to the total coding
 **Last Year Languages:**
 
 <pre>
-TypeScript  ████░░░░░░░░░░░░░░░░   21.9%  134 hrs 7 mins [AI 56% · Manual 44%]
-Markdown    ████░░░░░░░░░░░░░░░░   20.5%  125 hrs 9 mins [AI 78% · Manual 22%]
-Python      ███░░░░░░░░░░░░░░░░░   15.6%  95 hrs 33 mins [AI 75% · Manual 25%]
-TeX         ███░░░░░░░░░░░░░░░░░   12.5%  76 hrs 32 mins [AI 78% · Manual 22%]
-Other       ██░░░░░░░░░░░░░░░░░░    8.7%  52 hrs 55 mins [AI 100% · Manual 0%]
+TypeScript  ████░░░░░░░░░░░░░░░░   22.4%  139 hrs 57 mins [AI 58% · Manual 42%]
+Markdown    ████░░░░░░░░░░░░░░░░   21.8%  136 hrs 3 mins [AI 79% · Manual 21%]
+Python      ███░░░░░░░░░░░░░░░░░   15.0%  94 hrs 2 mins [AI 84% · Manual 16%]
+TeX         ██░░░░░░░░░░░░░░░░░░   12.2%  76 hrs 32 mins [AI 78% · Manual 22%]
+Other       ██░░░░░░░░░░░░░░░░░░    8.6%  53 hrs 38 mins [AI 100% · Manual 0%]
 </pre>
 <!-- WAKATIME_LASTYEARLANGUAGES:END -->
 
